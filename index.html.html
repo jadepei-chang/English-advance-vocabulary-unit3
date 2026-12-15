@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit 3｜英文單字音檔</title>
+<style>
+body{margin:0;font-family:-apple-system,"Noto Sans TC",sans-serif;background:#fff7f9;color:#333}
+header{background:linear-gradient(135deg,#ffb7c5,#ffd9a0);padding:30px 20px;text-align:center}
+h1{margin:0 0 6px;font-size:1.5rem} header p{margin:0;color:#6b4a3a}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+h2{font-size:1.1rem;margin:28px 0 12px;padding-left:10px;border-left:5px solid #ff8fab}
+.card{background:#fff;border:1px solid #f3d9de;border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.word{font-size:1.15rem;font-weight:700;margin-bottom:8px}
+.num{display:inline-block;background:#ff8fab;color:#fff;border-radius:999px;min-width:2em;text-align:center;padding:0.45em;margin-right:.5em;font-size:.85rem}
+audio{width:100%}
+</style>
+</head>
+<body>
+<header><h1>🌸 Unit 3 大考必勝單字</h1><p>英文單字音檔｜點播放，跟著唸三次</p></header>
+<main id="list"></main>
+<script>
+const groups=[["Unit 3", [["paw", "01-paw.mp3"], ["comment", "02-comment.mp3"], ["exception", "03-exception.mp3"], ["barrier", "04-barrier.mp3"], ["flea", "05-flea.mp3"], ["access", "06-access.mp3"], ["knob", "07-knob.mp3"], ["miner", "08-miner.mp3"], ["coward", "09-coward.mp3"], ["extent", "10-extent.mp3"], ["declare", "11-declare.mp3"], ["acid", "12-acid.mp3"], ["transform", "13-transform.mp3"], ["radar", "14-radar.mp3"], ["diagram", "15-diagram.mp3"], ["denial", "16-denial.mp3"], ["belongings", "17-belongings.mp3"], ["option", "18-option.mp3"], ["viewer", "19-viewer.mp3"], ["endure", "20-endure.mp3"], ["assemble", "21-assemble.mp3"], ["digest", "22-digest.mp3"], ["waken", "23-waken.mp3"], ["thorough", "24-thorough.mp3"], ["essential", "25-essential.mp3"], ["defend", "26-defend.mp3"], ["boost", "27-boost.mp3"], ["exaggerate", "28-exaggerate.mp3"], ["tumble", "29-tumble.mp3"], ["motivate", "30-motivate.mp3"], ["acquire", "31-acquire.mp3"], ["proceed", "32-proceed.mp3"], ["moderate", "33-moderate.mp3"], ["ambiguous", "34-ambiguous.mp3"], ["conservative", "35-conservative.mp3"], ["adequate", "36-adequate.mp3"], ["nutritious", "37-nutritious.mp3"], ["relevant", "38-relevant.mp3"], ["fertile", "39-fertile.mp3"], ["external", "40-external.mp3"]]]];
+let n=0,html="";
+for(const [title,words] of groups){
+html+="<h2>"+title+"</h2>";
+for(const [word,file] of words){
+n++;
+html+='<div class="card"><div class="word"><span class="num">'+String(n).padStart(2,"0")+'</span>'+word+'</div><audio controls preload="none" src="'+file+'"></audio></div>';
+}
+}
+document.getElementById("list").innerHTML=html;
+</script>
+</body>
+</html>
